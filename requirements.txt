@@ -1,0 +1,8 @@
+numpy
+sounddevice
+SpeechRecognition
+rapidfuzz
+pydub
+vosk
+pyttsx3
+requests

@@ -1,0 +1,26 @@
+{
+  "ollama_enabled": true,
+  "ollama_host": "http://127.0.0.1:11434",
+  "ollama_model": "qwen2.5-coder:1.5b",
+  "speak_answers": false,
+  "assistant_mode": "chat",
+  "asr_language": "ru",
+  "vosk_models": {
+    "ru": "models/vosk-model-small-ru-0.22",
+    "en": "models/vosk-model-small-en-us-0.15"
+  },
+  "smtp": {
+    "enabled": false,
+    "server": "smtp.gmail.com",
+    "port": 587,
+    "use_tls": true,
+    "username": "",
+    "password": "",
+    "from_email": ""
+  },
+  "paths": {
+    "desktop": "C:/Users/abidm/Desktop",
+    "downloads": "C:/Users/abidm/Downloads",
+    "documents": "C:/Users/abidm/Documents"
+  }
+}
